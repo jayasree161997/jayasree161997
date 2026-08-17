@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 About Me
 
-<!--
-**jayasree161997/jayasree161997** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Jayasree — a self-taught Python Full Stack Developer with a B.Com background.
 
-Here are some ideas to get you started:
+🐍 Passionate about Python and Full Stack Web Development
+💻 Building simple, responsive, and user-friendly web applications
+🌱 Continuously learning and improving my development skills
+⚙️ Working with Django, jQuery, and Django ORM
+🗄️ Working with SQLite, PostgreSQL, and MySQL
+🔧 Using Git and GitHub for version control
+🚀 Interested in building real-world projects
+🎯 Aspiring to grow as a professional software developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+**Languages:** Python • HTML • CSS • JavaScript
+
+**Framework:** Django
+
+**Web Technologies:** jQuery • Bootstrap
+
+**ORM:** Django ORM
+
+**Databases:** SQLite • PostgreSQL • MySQL
+
+**Tools:** Git • GitHub • VS Code
